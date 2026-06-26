@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site sobre Prometeu</title>
+</head>
+<body>
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    background: #111827;
+    color: white;
+    padding: 1rem 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Hero */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url('https://super.abril.com.br/historia/prometeu-o-inventor-da-humanidade/')
+    center/cover;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+/* Serviços */
+
+.servicos {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.servicos h2 {
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: #f4f4f4;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+/* Sobre */
+
+.sobre {
+    background: #f9fafb;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* Footer */
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsivo */
+
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+    </style>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Site sobre Prometeu</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre">Quem foi?</a></li>
+                    <li><a href="#servicos">Comunicação</a></li>
+                    <li><a href="#tecnologia">tecnologia</a></li>
+                    <li><a href="#contato">Considerações finais</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Prometeu</h2>
+            <p>Unindo a comunicação com  mito de Prometeu</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>quem foi a figura do Prometeu?</h2>
+            <p>
+                Prometeu é uma das figuras mais importantes da mitologia grega. Ele era um titã, uma raça de seres divinos que existiu antes dos deuses olímpicos liderados por Zeus. Seu nome é frequentemente associado à inteligência, à criatividade e à preocupação com a humanidade. <br>
+Segundo o mito, Prometeu teve um papel fundamental na criação dos seres humanos. Ao perceber que os homens eram frágeis e indefesos diante das forças da natureza, ele decidiu ajudá-los. Seu ato mais famoso foi roubar o fogo dos deuses e entregá-lo aos humanos. Na Grécia Antiga, o fogo simbolizava não apenas calor e proteção, mas também conhecimento, técnica, progresso e civilização.
+A atitude de Prometeu desagradou Zeus, que considerou o roubo uma afronta à autoridade divina. Como punição, Prometeu foi acorrentado a uma montanha, onde uma águia devorava diariamente seu fígado, que se regenerava durante a noite. Esse sofrimento se repetia sem fim, tornando-se um dos castigos mais conhecidos da mitologia grega. <br>
+Por causa de sua coragem e de seu sacrifício em benefício da humanidade, Prometeu é frequentemente visto como um símbolo de rebeldia, sabedoria e busca pelo conhecimento. Seu mito atravessou séculos e continua sendo estudado na literatura, na filosofia, na arte e em diversas áreas do conhecimento.
+            </p>
+        </div>
+    </section>
+
+    <section id="servicos" class="sobre">
+        <div class="container">
+            <h2>Sobre a Comunicação...</h2>
+            <p>
+                Na perspectiva da comunicação, o mito de Prometeu pode ser interpretado como uma representação da transmissão do conhecimento. Ao roubar o fogo dos deuses e entregá-lo aos seres humanos, Prometeu não ofereceu apenas uma ferramenta física, mas também um símbolo do saber, da técnica e do desenvolvimento da civilização. <br>
+O fogo pode ser entendido como uma metáfora da informação e do conhecimento que circulam entre os indivíduos. Assim como a comunicação permite que ideias, descobertas e experiências sejam compartilhadas, o gesto de Prometeu possibilitou que a humanidade evoluísse, criasse novas tecnologias e transformasse seu modo de vida.
+Nesse sentido, Prometeu pode ser visto como um mediador da comunicação, alguém que rompe barreiras para tornar o conhecimento acessível a todos. Seu ato demonstra que a troca de informações é fundamental para o progresso humano, mesmo quando desafia estruturas de poder estabelecidas. <br>
+Por isso, o mito de Prometeu continua sendo utilizado como símbolo da busca pelo conhecimento e da importância da comunicação como instrumento de transformação social, cultural e tecnológica.
+
+            </p>
+        </div>
+    </section>
+
+    
+
+    <section id="tecnologia" class="sobre">
+        <div class="container">
+            <h2>tecnologia</h2>
+            <p>
+                O mito de Prometeu nos leva a pensar sobre como a tecnologia começou a fazer parte da vida das pessoas. Quando Prometeu deu o fogo para os homens, ele não deu apenas algo para esquentar. Ele deu uma ferramenta que permitiu que as pessoas criassem coisas novas, como ferramentas, técnicas para fazer alimentos, objetos e até mesmo mudar a natureza para melhorar a vida das pessoas.
+Hoje em dia, podemos comparar o fogo com a tecnologia. Assim como o fogo mudou completamente a vida das primeiras cidades, as tecnologias de agora, como a internet, a inteligência artificial e os computadores, mudam a maneira como vivemos, trabalhamos e nos comunicamos.
+O mito de Prometeu também nos ensina que, quando avançamos em termos de tecnologia, temos que ser responsáveis. Prometeu foi punido por desafiar os deuses, mostrando que, mesmo que o conhecimento e a tecnologia tratem benefícios, é importante usar essas coisas com ética, responsabilidade e pensar bem sobre como vamos usá-las. Então, o mito continua atual, mostrando que o progresso tecnológico precisa vir junto com a consciência de que estamos fazendo algo pelo bem das pessoas.
+Assim, Prometeu se tornou um símbolo de inovação, criatividade e busca por conhecimento. Ele representa a capacidade das pessoas de usar a tecnologia para mudar o mundo e ajudar a sociedade a evoluir.
+            </p>
+        </div>
+    </section>
+
+    <section id="contato" class="sobre">
+            <div class="container">
+                <h2>Considerações finais</h2>
+                <p>
+                    Este trabalho foi elaborado para fins acadêmicos, com o objetivo de obtenção de nota na disciplina, bem como para promover a compreensão do mito de Prometeu e sua relação com a comunicação e a transmissão do conhecimento.
+                </p>
+            </div>
+        </section>
+    <footer id="contato">
+        <div class="container">
+            <p>&copy; 2026 Site do Prometeu. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
